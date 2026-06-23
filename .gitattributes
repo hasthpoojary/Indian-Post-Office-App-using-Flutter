@@ -1,6 +1,7 @@
 Indian-Post-Office-App-using-Flutter filter=lfs diff=lfs merge=lfs -text
-linux/** linguist-generated=true
-windows/** linguist-generated=true
-macos/** linguist-generated=true
-android/** linguist-generated=true
-ios/** linguist-generated=true
+
+post_office_india/linux/** linguist-generated=true
+post_office_india/windows/** linguist-generated=true
+post_office_india/macos/** linguist-generated=true
+post_office_india/android/** linguist-generated=true
+post_office_india/ios/** linguist-generated=true
